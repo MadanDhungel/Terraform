@@ -1,18 +1,25 @@
-Deploying a 3 tier application
+## Deploying a 3 tier application with terraform making your own module:
+
 
 ```
+Deployed on ubuntu 24.09 on virtual lab
+K3s running inside with localstack 
+```
+
+## Objective
+
+## 1. create vpc
+## 2. create internet gateway
+## 3. create route table
+## 4. create a subnet
+## 5. associate route table with subnet
+## 6. create a security group and allow port 80,443,22
+## 7. create a network intrface and attach to subnet(step 4)
+## 8. Assign an elastic IP to the network interface(step 7)
+## 9. create an ubuntu server and install/enable apache2
 
 
-#1. create vpc
-#2. create internet gateway
-#3. create route table
-#4. create a subnet
-#5. associate route table with subnet
-#6. create a security group and allow port 80,443,22
-#7. create a network intrface and attach to subnet(step 4)
-#8. Assign an elastic IP to the network interface(step 7)
-#9. create an ubuntu server and install/enable apache2
-
+```
 #1. create vpc
 resource "aws_vpc" "production" {
   cidr_block = "10.0.0.0/16"
