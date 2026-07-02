@@ -1,5 +1,5 @@
 variable "project_name" {
   description = "3-tier application detail"
   type        = string
-  default     = "3_tier"
+  default     = "3-tier"
 }

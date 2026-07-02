@@ -17,3 +17,13 @@ variable "private_subnets" {
   description = "The CIDR block for the private subnets"
   type        = list(string)
 }
+
+variable "public_subnets_az" {
+  description = "The availability zones for the public subnets"
+  type        = list(string)
+}
+
+variable "private_subnets_az" {
+  description = "The availability zones for the private subnets"
+  type        = list(string)
+}

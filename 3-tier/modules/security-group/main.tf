@@ -1,4 +1,4 @@
-resource "aws_security_group" "sg_name" {
+resource "aws_security_group" "sg" {
   name        = var.sg_name
   description = "Security group for ${var.sg_name}"
   vpc_id      = var.vpc_id

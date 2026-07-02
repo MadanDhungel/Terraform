@@ -9,6 +9,6 @@ variable "vpc_id" {
 }
 
 variable "ingress_ports" {
-  type        = list(number)
+  type        = list(string)
   description = "List of allowed inbound ports"
 }
