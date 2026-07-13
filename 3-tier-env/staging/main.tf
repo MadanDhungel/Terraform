@@ -15,7 +15,7 @@
 # }
 
 module "vpc" {
-  source = "./modules/vpc"
+  source = "../modules/vpc"
 
   project_name    = "3_tier_app"
   vpc_cidr        = "10.0.0.0/16"
@@ -26,7 +26,7 @@ module "vpc" {
 }
 
 module "security-group" {
-  source = "./modules/security-group"
+  source = "../modules/security-group"
 
   sg_name       = "${var.project_name}-sg"
   vpc_id        = module.vpc.tier_vpc
@@ -34,7 +34,7 @@ module "security-group" {
 }
 
 module "ec2" {
-  source = "./modules/ec2"
+  source = "../modules/ec2"
 
   ami             = "ami-0c55b159cbfafe1f0"
   instance_type   = "t2.micro"
@@ -44,12 +44,12 @@ module "ec2" {
 
 
 module "s3" {
-  source      = "./modules/s3"
+  source      = "../modules/s3"
   bucket_name = "${var.project_name}-bucket"
 }
 
 module "terraform_state_file" {
-  source      = "./modules/s3"
+  source      = "../modules/s3"
   bucket_name = "${var.project_name}-tf-state"
   
 }
